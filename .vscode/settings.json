@@ -1,0 +1,55 @@
+{
+  // --- Look & feel ---
+  "workbench.colorTheme": "GitHub Dark Default", // same as yours
+  "workbench.sideBar.location": "right", // same as yours
+  "editor.minimap.enabled": false, // reduce noise; re-enable if you like it
+  "editor.stickyScroll.enabled": true, // keep context (functions/classes) pinned
+  "breadcrumbs.enabled": true, // quick nav at top
+  "window.commandCenter": true,
+  "editor.fontSize": 16,
+  // --- Files & formatting ---
+  "files.trimTrailingWhitespace": true, // cleaner diffs
+  "files.insertFinalNewline": true, // POSIX-friendly files
+  "editor.formatOnSave": true, // auto-fix on save (relies on your formatter)
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit" // run when editor chooses to (prettier/ruff/eslint safe)
+  },
+  // --- IntelliSense & AI ergonomics ---
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "editor.inlineSuggest.enabled": true, // ghost text (good with GitHub Copilot/Cursor/Codeium)
+  "editor.suggest.showSnippets": true,
+  "editor.suggestSelection": "first",
+  "editor.parameterHints.enabled": true,
+  // --- Git / Diff / Source Control ---
+  "git.autofetch": true, // same as yours
+  "git.openRepositoryInParentFolders": "always", // same as yours
+  "diffEditor.ignoreTrimWhitespace": false, // same as yours (strict diffs)
+  "scm.inputFontFamily": "Menlo, Monaco, 'Courier New', monospace",
+  // --- Explorer / UI behavior ---
+  "explorer.compactFolders": false, // same as yours
+  "workbench.editor.editorActionsLocation": "hidden", // same as yours (clean title bar)
+  "window.zoomLevel": 0, // set to taste (0 = default)
+  // --- Terminal ---
+  "terminal.integrated.defaultProfile.osx": "zsh", // mac default; switch to "pwsh" if you use PowerShell
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.integrated.shellIntegration.suggestEnabled": true,
+  // --- Cursor / AI specific (safe to keep in VS Code; ignored if unknown) ---
+  "cursor.chat.preferInline": true, // quick in-file edits
+  "cursor.decorations.experimentalDiffGutter": true, // nice visual feedback on AI edits
+  "cursor.repo.contextDepth": "auto", // give AI enough repo context automatically
+  // --- Things you had (kept as-is) ---
+  "tabnine.experimentalAutoImports": true,
+  "terminal.integrated.stickyScroll.enabled": true,
+  "geminicodeassist.project": "",
+  // --- Optional: trust prompts in repos you own (comment out if you prefer prompts) ---
+  // "security.workspace.trust.untrustedFiles": "open"
+  // --- Optional: turn off telemetry (personal preference) ---
+  "telemetry.telemetryLevel": "off",
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}

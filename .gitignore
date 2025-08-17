@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Editor caches
+.vscode/.history
+.vscode/ipch
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Tool caches
+.cache/
+.ruff_cache/

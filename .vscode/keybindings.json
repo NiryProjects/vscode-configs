@@ -1,0 +1,50 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "cmd+i",
+        "command": "composerMode.agent"
+    },
+    {
+        "key": "cmd+e",
+        "command": "composerMode.background"
+    },
+    // === Your multi-context "ctrl+cmd+space" ===
+    {
+        "key": "ctrl+cmd+space",
+        "command": "editor.action.triggerSuggest",
+        "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly && !suggestWidgetVisible"
+    },
+    {
+        "key": "ctrl+cmd+space",
+        "command": "focusSuggestion",
+        "when": "suggestWidgetVisible && textInputFocus && !suggestWidgetHasFocusedSuggestion"
+    },
+    {
+        "key": "ctrl+cmd+space",
+        "command": "toggleSuggestionDetails",
+        "when": "suggestWidgetHasFocusedSuggestion && suggestWidgetVisible && textInputFocus"
+    },
+    // Integrated Terminal: send sequences (PowerShell-only; safe no-op in zsh)
+    {
+        "key": "ctrl+cmd+space",
+        "command": "workbench.action.terminal.sendSequence",
+        "when": "terminalFocus && terminalShellIntegrationEnabled && !accessibilityModeEnabled && terminalShellType == 'pwsh'",
+        "args": {
+            "text": "\u001b[24~a"
+        }
+    },
+    {
+        "key": "ctrl+cmd+space",
+        "command": "workbench.action.terminal.sendSequence",
+        "when": "config.terminal.integrated.shellIntegration.suggestEnabled && terminalFocus && terminalShellIntegrationEnabled && !accessibilityModeEnabled && terminalShellType == 'pwsh'",
+        "args": {
+            "text": "\u001b[24~e"
+        }
+    },
+    // Expand to full lines; repeat to grow
+    {
+        "key": "shift+cmd+a",
+        "command": "expandLineSelection",
+        "when": "textInputFocus"
+    }
+]
