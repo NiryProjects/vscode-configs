@@ -51,5 +51,8 @@
   "telemetry.telemetryLevel": "off",
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  },
+  "database-client.autoSync": true,
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.fontWeight": "normal"
 }
